@@ -1,0 +1,77 @@
+/* Left Gradient Panel */
+.root {
+    -fx-font-family: "Roboto", "Segoe UI", "Arial";
+    -fx-text-fill: #FFFFFF;
+
+    -fx-background-image: url("../assets/bg.jpg");
+    -fx-background-repeat: no-repeat;
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+}
+.left-panel {
+    -fx-background-color: linear-gradient(to bottom right, #ffb400, #ff7200, #ff9900);
+    -fx-background-radius: 20px 0 0 20px;   /* rounded only left corners */
+    -fx-background-insets: 0;
+}
+
+/* Close Button */
+.close-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #333;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+
+.main-box{
+    -fx-padding-left: 20;
+}
+
+/* Right Form */
+.login-form {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 0 20px 20px 0;
+    -fx-padding: 30;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0.2, 2, 2);
+}
+
+/* Input Fields */
+.login-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #888 transparent;
+    -fx-border-width: 0 0 2 0;
+    -fx-font-size: 14px;
+    -fx-padding: 5 0 5 0;
+}
+.login-field:focused {
+    -fx-border-color: linear-gradient(to right, #ff7200, #ffb400);
+    -fx-text-fill: #333;
+}
+
+/* Gradient Button */
+.login-btn {
+    -fx-background-color: linear-gradient(to right, #ffb400, #ff7200, #ff9900);
+    -fx-background-radius: 10;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-padding: 8 20 8 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0.2, 2, 2);
+}
+.login-btn:hover {
+    -fx-opacity: 0.9;
+}
+
+.text-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ff7200;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+}
+.text-btn:hover {
+    -fx-underline: true;
+    -fx-text-fill: #0090ff;
+}
+.alert-login{
+
+    -fx-min-width: 200px;
+    -fx-alignment: center;
+}

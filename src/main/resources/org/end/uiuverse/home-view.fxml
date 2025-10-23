@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.Tooltip?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.end.uiuverse.controllers.HomeController">
+    <!-- Sidebar -->
+    <left>
+        <VBox alignment="TOP_CENTER" prefHeight="481.0" prefWidth="42.0" spacing="80" styleClass="sidebar">
+            <VBox alignment="TOP_CENTER" prefHeight="200.0" prefWidth="100.0" spacing="30.0">
+                <children>
+                    <Hyperlink onAction="#goHome" styleClass="sidebar-btn home-btn">
+                        <tooltip>
+                            <Tooltip text="Home" />
+                        </tooltip>
+                        <graphic>
+                            <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                                <image>
+                                    <Image url="@assets/home.png" />
+                                </image>
+                            </ImageView>
+                        </graphic>
+                    </Hyperlink>
+
+                    <Hyperlink onAction="#goForum" styleClass="sidebar-btn forum-btn">
+                        <tooltip>
+                            <Tooltip text="Forum" />
+                        </tooltip>
+                        <graphic>
+                            <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                                <image>
+                                    <Image url="@assets/forum.png" />
+                                </image>
+                            </ImageView>
+                        </graphic>
+                    </Hyperlink>
+                    <Hyperlink onAction="#goInbox" styleClass="sidebar-btn inbox-btn">
+                        <tooltip>
+                            <Tooltip text="Inbox" />
+                        </tooltip>
+                        <graphic>
+                            <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                                <image>
+                                    <Image url="@assets/message.png" />
+                                </image>
+                            </ImageView>
+                        </graphic>
+                    </Hyperlink>
+                    <Hyperlink onAction="#goAnnouncements" styleClass="sidebar-btn ann-btn">
+                        <tooltip>
+                            <Tooltip text="Announcements" />
+                        </tooltip>
+                        <graphic>
+                            <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                                <image>
+                                    <Image url="@assets/announcement.png" />
+                                </image>
+                            </ImageView>
+                        </graphic>
+                    </Hyperlink>
+                    <Hyperlink onAction="#goEvents" styleClass="sidebar-btn events-btn">
+                        <tooltip>
+                            <Tooltip text="Events" />
+                        </tooltip>
+                        <graphic>
+                            <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                                <image>
+                                    <Image url="@assets/event.png" />
+                                </image>
+                            </ImageView>
+                        </graphic>
+                    </Hyperlink>
+                    <Hyperlink onAction="#goCareer" styleClass="sidebar-btn career-btn">
+                        <tooltip>
+                            <Tooltip text="Career Corner" />
+                        </tooltip>
+                        <graphic>
+                            <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                                <image>
+                                    <Image url="@assets/career.png" />
+                                </image>
+                            </ImageView>
+                        </graphic>
+                    </Hyperlink>
+                    <Hyperlink onAction="#goAlumni" styleClass="sidebar-btn alumni-btn">
+                        <tooltip>
+                            <Tooltip text="Alumni" />
+                        </tooltip>
+                        <graphic>
+                            <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                                <image>
+                                    <Image url="@assets/alumni.png" />
+                                </image>
+                            </ImageView>
+                        </graphic>
+                    </Hyperlink>
+                    <Hyperlink onAction="#goActivities" styleClass="sidebar-btn activity-btn">
+                        <tooltip>
+                            <Tooltip text="My Activities" />
+                        </tooltip>
+                        <graphic>
+                            <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                                <image>
+                                    <Image url="@assets/todolist.png" />
+                                </image>
+                            </ImageView>
+                        </graphic>
+                    </Hyperlink>
+                    <Hyperlink onAction="#goFaculty" styleClass="sidebar-btn faculty-btn">
+                        <tooltip>
+                            <Tooltip text="Faculty Panel" />
+                        </tooltip>
+                        <graphic>
+                            <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                                <image>
+                                    <Image url="@assets/teacher.png" />
+                                </image>
+                            </ImageView>
+                        </graphic>
+                    </Hyperlink>
+                </children>
+            </VBox>
+            <VBox alignment="BOTTOM_CENTER" prefHeight="200.0" prefWidth="100.0" spacing="10.0">
+                <children>
+                    <Hyperlink onAction="#goNotifications" styleClass="sidebar-btn noti-btn">
+                        <tooltip>
+                            <Tooltip text="Notifications" />
+                        </tooltip>
+                        <graphic>
+                            <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                                <image>
+                                    <Image url="@assets/notification.png" />
+                                </image>
+                            </ImageView>
+                        </graphic>
+                    </Hyperlink>
+                    <Hyperlink onAction="#goProfile" styleClass="sidebar-btn user-btn">
+                        <tooltip>
+                            <Tooltip text="Profile" />
+                        </tooltip>
+                        <graphic>
+                            <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                                <image>
+                                    <Image url="@assets/profile.png" />
+                                </image>
+                            </ImageView>
+                        </graphic>
+                    </Hyperlink>
+                    <Hyperlink onAction="#goSettings" styleClass="sidebar-btn settings-btn">
+                        <tooltip>
+                            <Tooltip text="Settings" />
+                        </tooltip>
+                        <graphic>
+                            <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                                <image>
+                                    <Image url="@assets/settings.png" />
+                                </image>
+                            </ImageView>
+                        </graphic>
+                    </Hyperlink>
+                </children>
+            </VBox>
+        </VBox>
+
+
+    </left>
+    <!-- Top Bar -->
+    <top>
+        <HBox alignment="CENTER_LEFT" prefHeight="104.0" prefWidth="877.0" spacing="20" styleClass="topbar">
+            <Label prefHeight="39.0" prefWidth="183.0" styleClass="breadcrumb" text="UIUVerse" textFill="#ff8c00">
+                <graphic>
+                    <ImageView fitHeight="64.0" fitWidth="90.0" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                            <Image url="@assets/logo2.png" />
+                        </image>
+                    </ImageView>
+                </graphic>
+                <font>
+                    <Font name="System Bold" size="12.0" />
+                </font></Label>
+            <Pane prefHeight="64.0" prefWidth="397.0" HBox.hgrow="ALWAYS" />
+            <TextField promptText="Search UIU Verse..." styleClass="searchbar" />
+        </HBox>
+    </top>
+    <!-- Main content -->
+    <center>
+        <BorderPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+            <top>
+                <HBox alignment="CENTER_LEFT" spacing="20" styleClass="topbar">
+                    <Label styleClass="title" text="UIUVerse Newsfeed" />
+                </HBox>
+            </top>
+            <center>
+                <VBox alignment="TOP_CENTER" spacing="30" styleClass="main-content">
+                    <!-- Profile Summary Section -->
+                    <HBox alignment="CENTER_LEFT" spacing="20">
+                        <ImageView fitHeight="80" fitWidth="80">
+                            <image>
+                                <Image url="@assets/profile.png" />
+                            </image>
+                        </ImageView>
+                        <VBox spacing="4">
+                            <Label styleClass="profile-welcome" text="Welcome, {username}!" />
+                            <Label styleClass="profile-desc" text="Role: Student | Dept: CSE" />
+                            <HBox spacing="10">
+                                <Button onAction="#onViewProfile" styleClass="profile-link" text="View Profile" />
+                                <Button onAction="#onViewActivities" styleClass="profile-link" text="My Activities" />
+                            </HBox>
+                        </VBox>
+                    </HBox>
+                    <!-- Trending Topics -->
+                    <HBox alignment="CENTER_LEFT" spacing="10">
+                        <Label styleClass="trending-label" text="Trending:" />
+                        <Button styleClass="hashtag" text="#UIU" />
+                        <Button styleClass="hashtag" text="#Career" />
+                        <Button styleClass="hashtag" text="#TechTalks" />
+                        <Button styleClass="hashtag" text="#Events" />
+                    </HBox>
+                    <!-- Newsfeed -->
+                    <ScrollPane fitToWidth="true" styleClass="newsfeed-scroll">
+                        <VBox fx:id="newsfeedBox" spacing="18" styleClass="newsfeed-list" />
+                    </ScrollPane>
+                </VBox>
+            </center>
+        </BorderPane>
+    </center>
+   <stylesheets>
+      <URL value="@styles/dashboard.css" />
+      <URL value="@styles/Home.css" />
+   </stylesheets>
+</BorderPane>

@@ -1,0 +1,101 @@
+.root, .main-content {
+    -fx-background-color: #f7f8fa;
+    -fx-font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+}
+
+.sidebar {
+    -fx-background-color: #ff7200;
+    -fx-padding: 20 0 20 0;
+    -fx-spacing: 15;
+    -fx-pref-width: 70;
+}
+.sidebar-btn {
+    -fx-background-color: transparent;
+    -fx-min-width: 44;
+    -fx-min-height: 44;
+    -fx-max-width: 44;
+    -fx-max-height: 44;
+    -fx-cursor: hand;
+    -fx-background-radius: 12;
+    /* You can set -fx-graphic here with SVG or PNG for icons */
+}
+.sidebar-btn:hover {
+    -fx-background-color: #3d425a;
+}
+.topbar {
+    -fx-background-color: #fff;
+    -fx-padding: 20 40 20 40;
+    -fx-spacing: 16;
+    -fx-effect: dropshadow(gaussian,rgba(0,0,0,0.04), 4,0,0,2);
+}
+.breadcrumb {
+    -fx-text-fill: #ff7200;
+    -fx-font-size: 19px;
+    -fx-font-weight: 900;
+}
+.searchbar {
+    -fx-background-radius: 20;
+    -fx-background-color: #f0f1f3;
+    -fx-padding: 7 20 7 20;
+    -fx-max-width: 200;
+}
+.icon-btn {
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+.title {
+    -fx-font-size: 28px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #23273a;
+}
+.new-project-btn {
+    -fx-background-color: #ff7200;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8;
+    -fx-padding: 6 20 6 20;
+    -fx-font-weight: 600;
+}
+.new-project-btn:hover {
+    -fx-background-color: #13a06f;
+}
+.cardsFlow {
+    -fx-padding: 30;
+}
+.dashboard-card {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(gaussian,rgba(0,0,0,0.07), 8,0,0,3);
+    -fx-padding: 30 28 30 28;
+    -fx-min-width: 260;
+    -fx-max-width: 260;
+    -fx-min-height: 170;
+    -fx-max-height: 170;
+    -fx-spacing: 10;
+    -fx-cursor: hand;
+    -fx-transition: 0.2s;
+}
+.dashboard-card:hover {
+    -fx-effect: dropshadow(gaussian,rgba(22,199,132,0.13), 14,0,0,6);
+    -fx-translate-y: -4;
+}
+.card-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #23273a;
+}
+.card-company {
+    -fx-text-fill: #7f8699;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+}
+.card-desc {
+    -fx-text-fill: #3d425a;
+    -fx-font-size: 14px;
+}
+.card-time {
+    -fx-text-fill: #b6b8c2;
+    -fx-font-size: 12px;
+    -fx-font-weight: 500;
+    -fx-alignment: TOP_RIGHT;
+}

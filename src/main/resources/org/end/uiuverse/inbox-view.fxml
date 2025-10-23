@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="541.0" prefWidth="693.0" stylesheets="@styles/inbox.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.end.uiuverse.controllers.Controller">
+    <!-- Contact List -->
+    <left>
+        <VBox styleClass="contact-list">
+            <Label styleClass="contact-list-title" text="Chats" />
+            <ListView fx:id="chatListView" prefHeight="478.0" prefWidth="197.0" styleClass="contact-list-view" />
+        </VBox>
+    </left>
+    <!-- Main Chat Area -->
+    <center>
+        <BorderPane styleClass="chat-area">
+            <top>
+                <HBox alignment="CENTER_LEFT" spacing="12" styleClass="chat-header">
+                    <ImageView fx:id="chatAvatar" fitHeight="40" fitWidth="40" />
+                    <VBox>
+                        <Label fx:id="chatName" styleClass="chat-name" />
+                        <Label fx:id="chatStatus" styleClass="chat-status" />
+                    </VBox>
+                </HBox>
+            </top>
+            <center>
+                <ScrollPane fx:id="sp_main" fitToWidth="true" styleClass="chat-scroll">
+                    <VBox fx:id="vbox_messages" spacing="8" styleClass="message-box" />
+                </ScrollPane>
+            </center>
+            <bottom>
+                <HBox alignment="CENTER_LEFT" spacing="8" styleClass="chat-input-bar">
+                    <TextField fx:id="tf_message" promptText="Type a message..." styleClass="chat-input" />
+                    <Button styleClass="emoji-btn" text="😊" />
+                    <Button fx:id="button_send"  styleClass="send-btn" text="Send" />
+                </HBox>
+            </bottom>
+        </BorderPane>
+    </center>
+</BorderPane>
